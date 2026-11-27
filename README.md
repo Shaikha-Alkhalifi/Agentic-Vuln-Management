@@ -75,4 +75,6 @@ python3 security_test.py
 
 All scanning targeted a deliberately vulnerable virtual machine owned by the team, on an isolated host-only network. The prompt-injection test was run only against our own agent and data. Vulnerability data comes from public sources (NVD, FIRST EPSS, CISA KEV, Vulners).
 
+## Declaration of AI use
+
 Claude (Anthropic) was used to explain concepts, to draft and debug the Python programs.Gemini (Google) is a component of the system (the LLM inside the agent) and was not used to write the paper. The team designed and ran all experiments in our own lab, made the asset-criticality and model decisions, checked every reported number against the result files, and takes responsibility for the content.
