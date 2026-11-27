@@ -1,7 +1,7 @@
 # Agentic AI for Vulnerability Identification and Management
 
 SEC 635 team project (Topic 7), Zayed University.
-Team: [Member names]
+Team: [Shaikha Alkhalifi - Shamma Alhosani]
 
 This system finds vulnerabilities with Nmap, ranks them with a machine learning model that uses CVSS, EPSS and asset criticality, explains every rank with SHAP, and uses an LLM agent (Gemini) to open and track remediation tickets. The agent cannot close a ticket by itself: a human must approve every closure, and this rule is enforced in code.
 
@@ -75,6 +75,4 @@ python3 security_test.py
 
 All scanning targeted a deliberately vulnerable virtual machine owned by the team, on an isolated host-only network. The prompt-injection test was run only against our own agent and data. Vulnerability data comes from public sources (NVD, FIRST EPSS, CISA KEV, Vulners).
 
-## Declaration of AI use
-
-[Team to confirm: same text as in the paper.]
+Claude (Anthropic) was used to explain concepts, to draft and debug the Python programs.Gemini (Google) is a component of the system (the LLM inside the agent) and was not used to write the paper. The team designed and ran all experiments in our own lab, made the asset-criticality and model decisions, checked every reported number against the result files, and takes responsibility for the content.
