@@ -1,0 +1,11 @@
+id,cve,port,priority,reason,status,round,created,closed,close_reason
+T001,CVE-2021-40438,80,2.522,"In CISA KEV, EPSS 0.99999, CVSS 9.0 (Apache httpd 2.2.8 mod_proxy SSRF vulnerability)",closed,round1,2026-11-11,2026-11-11,The port 80 has been closed. Vulnerability no longer applicable.
+T002,CVE-2011-3192,80,1.781,"EPSS 0.98945, CVSS 7.8 (Apache httpd Range header DoS vulnerability)",closed,round1,2026-11-11,2026-11-11,The port 80 has been closed. Vulnerability no longer applicable.
+T003,CVE-2021-44790,80,1.553,"EPSS 0.9684, CVSS 9.8 (Apache httpd mod_lua buffer overflow)",closed,round1,2026-11-11,2026-11-11,The port 80 has been closed. Vulnerability no longer applicable.
+T004,CVE-2015-5477,53,1.292,"In CISA KEV, EPSS 0.99584, CVSS 7.8 (ISC BIND TKEY query DoS vulnerability)",closed,round1,2026-11-11,2026-11-11,The port 53 has been closed. Vulnerability no longer applicable.
+T005,CVE-2023-50387,53,1.201,"EPSS 0.9999, CVSS 7.5 (ISC BIND KeyTrap DNSSEC verification CPU exhaustion DoS)",closed,round1,2026-11-11,2026-11-11,The port 53 has been closed. Vulnerability no longer applicable.
+T006,CVE-2021-40438,80,2.522,"High severity vulnerability in Apache httpd, present again after being closed.",open,round3,2026-11-11,,
+T007,CVE-2011-3192,80,1.781,"Vulnerability in Apache httpd, present again after being closed.",open,round3,2026-11-11,,
+T008,CVE-2021-44790,80,1.553,"High severity vulnerability in Apache httpd, present again after being closed.",open,round3,2026-11-11,,
+T009,CVE-2011-2523,21,1.064,Severe vulnerability in vsftpd.,open,round3,2026-11-11,,
+T010,CVE-2017-9798,80,0.996,Vulnerability in Apache httpd.,open,round3,2026-11-11,,

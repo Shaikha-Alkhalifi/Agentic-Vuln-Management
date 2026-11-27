@@ -1,0 +1,151 @@
+method,run,average_precision,kev_in_top50
+"GB original (200 trees, depth 3)",1,0.6912,14
+"GB original (200 trees, depth 3)",2,0.5489,12
+"GB original (200 trees, depth 3)",3,0.5293,14
+"GB original (200 trees, depth 3)",4,0.8642,17
+"GB original (200 trees, depth 3)",5,0.695,15
+"GB original (200 trees, depth 3)",6,0.8277,17
+"GB original (200 trees, depth 3)",7,0.576,12
+"GB original (200 trees, depth 3)",8,0.6812,13
+"GB original (200 trees, depth 3)",9,0.69,15
+"GB original (200 trees, depth 3)",10,0.7598,14
+"GB original (200 trees, depth 3)",11,0.7604,15
+"GB original (200 trees, depth 3)",12,0.6654,14
+"GB original (200 trees, depth 3)",13,0.6063,12
+"GB original (200 trees, depth 3)",14,0.8003,17
+"GB original (200 trees, depth 3)",15,0.6678,15
+"GB original (200 trees, depth 3)",16,0.6624,13
+"GB original (200 trees, depth 3)",17,0.7837,14
+"GB original (200 trees, depth 3)",18,0.6383,14
+"GB original (200 trees, depth 3)",19,0.6775,16
+"GB original (200 trees, depth 3)",20,0.703,12
+"GB original (200 trees, depth 3)",21,0.7394,15
+"GB original (200 trees, depth 3)",22,0.6513,14
+"GB original (200 trees, depth 3)",23,0.7075,13
+"GB original (200 trees, depth 3)",24,0.7877,15
+"GB original (200 trees, depth 3)",25,0.6564,14
+"GB simpler (100 trees, depth 2)",1,0.7343,14
+"GB simpler (100 trees, depth 2)",2,0.6057,12
+"GB simpler (100 trees, depth 2)",3,0.6908,14
+"GB simpler (100 trees, depth 2)",4,0.9217,16
+"GB simpler (100 trees, depth 2)",5,0.7994,15
+"GB simpler (100 trees, depth 2)",6,0.8438,15
+"GB simpler (100 trees, depth 2)",7,0.7026,13
+"GB simpler (100 trees, depth 2)",8,0.7667,14
+"GB simpler (100 trees, depth 2)",9,0.6895,15
+"GB simpler (100 trees, depth 2)",10,0.8019,14
+"GB simpler (100 trees, depth 2)",11,0.7838,16
+"GB simpler (100 trees, depth 2)",12,0.6901,13
+"GB simpler (100 trees, depth 2)",13,0.7236,13
+"GB simpler (100 trees, depth 2)",14,0.8571,16
+"GB simpler (100 trees, depth 2)",15,0.7477,15
+"GB simpler (100 trees, depth 2)",16,0.7145,13
+"GB simpler (100 trees, depth 2)",17,0.8725,16
+"GB simpler (100 trees, depth 2)",18,0.7532,14
+"GB simpler (100 trees, depth 2)",19,0.8023,16
+"GB simpler (100 trees, depth 2)",20,0.7146,12
+"GB simpler (100 trees, depth 2)",21,0.7629,15
+"GB simpler (100 trees, depth 2)",22,0.6775,14
+"GB simpler (100 trees, depth 2)",23,0.7802,14
+"GB simpler (100 trees, depth 2)",24,0.8133,14
+"GB simpler (100 trees, depth 2)",25,0.6891,13
+"GB simplest (depth 2, big leaves)",1,0.7799,15
+"GB simplest (depth 2, big leaves)",2,0.5098,12
+"GB simplest (depth 2, big leaves)",3,0.7051,14
+"GB simplest (depth 2, big leaves)",4,0.8542,17
+"GB simplest (depth 2, big leaves)",5,0.8291,15
+"GB simplest (depth 2, big leaves)",6,0.8453,15
+"GB simplest (depth 2, big leaves)",7,0.5423,13
+"GB simplest (depth 2, big leaves)",8,0.7994,15
+"GB simplest (depth 2, big leaves)",9,0.7365,15
+"GB simplest (depth 2, big leaves)",10,0.809,14
+"GB simplest (depth 2, big leaves)",11,0.7272,16
+"GB simplest (depth 2, big leaves)",12,0.6151,13
+"GB simplest (depth 2, big leaves)",13,0.7348,13
+"GB simplest (depth 2, big leaves)",14,0.8863,16
+"GB simplest (depth 2, big leaves)",15,0.7762,14
+"GB simplest (depth 2, big leaves)",16,0.7298,14
+"GB simplest (depth 2, big leaves)",17,0.8697,16
+"GB simplest (depth 2, big leaves)",18,0.7637,14
+"GB simplest (depth 2, big leaves)",19,0.6777,16
+"GB simplest (depth 2, big leaves)",20,0.7069,13
+"GB simplest (depth 2, big leaves)",21,0.742,15
+"GB simplest (depth 2, big leaves)",22,0.6579,14
+"GB simplest (depth 2, big leaves)",23,0.7542,14
+"GB simplest (depth 2, big leaves)",24,0.824,14
+"GB simplest (depth 2, big leaves)",25,0.7322,13
+Linear regression,1,0.744,14
+Linear regression,2,0.6233,13
+Linear regression,3,0.6692,12
+Linear regression,4,0.9132,16
+Linear regression,5,0.8229,15
+Linear regression,6,0.8252,15
+Linear regression,7,0.7181,13
+Linear regression,8,0.7598,14
+Linear regression,9,0.6899,15
+Linear regression,10,0.7895,14
+Linear regression,11,0.7314,15
+Linear regression,12,0.6957,13
+Linear regression,13,0.7282,14
+Linear regression,14,0.8368,16
+Linear regression,15,0.7724,14
+Linear regression,16,0.6864,13
+Linear regression,17,0.8396,15
+Linear regression,18,0.7168,14
+Linear regression,19,0.851,16
+Linear regression,20,0.6899,12
+Linear regression,21,0.8183,16
+Linear regression,22,0.6804,14
+Linear regression,23,0.7567,13
+Linear regression,24,0.8078,14
+Linear regression,25,0.7286,13
+EPSS only,1,0.6912,14
+EPSS only,2,0.6492,13
+EPSS only,3,0.5306,12
+EPSS only,4,0.8823,16
+EPSS only,5,0.773,15
+EPSS only,6,0.788,15
+EPSS only,7,0.6965,13
+EPSS only,8,0.7484,14
+EPSS only,9,0.6777,15
+EPSS only,10,0.6406,14
+EPSS only,11,0.7199,15
+EPSS only,12,0.6787,13
+EPSS only,13,0.6915,14
+EPSS only,14,0.7747,16
+EPSS only,15,0.6435,14
+EPSS only,16,0.6382,13
+EPSS only,17,0.7153,15
+EPSS only,18,0.6639,14
+EPSS only,19,0.8719,16
+EPSS only,20,0.6646,12
+EPSS only,21,0.8192,16
+EPSS only,22,0.6069,14
+EPSS only,23,0.7382,13
+EPSS only,24,0.768,14
+EPSS only,25,0.5929,13
+CVSS only,1,0.0828,5
+CVSS only,2,0.0397,0
+CVSS only,3,0.0459,0
+CVSS only,4,0.1019,2
+CVSS only,5,0.0923,4
+CVSS only,6,0.0705,1
+CVSS only,7,0.0677,3
+CVSS only,8,0.0597,2
+CVSS only,9,0.0534,1
+CVSS only,10,0.0974,3
+CVSS only,11,0.0815,2
+CVSS only,12,0.0521,1
+CVSS only,13,0.0387,0
+CVSS only,14,0.106,5
+CVSS only,15,0.074,1
+CVSS only,16,0.0685,2
+CVSS only,17,0.0814,1
+CVSS only,18,0.0561,1
+CVSS only,19,0.0594,3
+CVSS only,20,0.0815,3
+CVSS only,21,0.0648,4
+CVSS only,22,0.0725,1
+CVSS only,23,0.059,3
+CVSS only,24,0.0864,1
+CVSS only,25,0.0602,2
